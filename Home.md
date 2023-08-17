@@ -5,9 +5,10 @@ Lowkey tryna learn this git thing ez
 ---
 
 Contributed by : [https://github.com/ST10091912]
-Contributed by : [https://github.com/MokgadiV]
+
 
 okay
+Contributed by : [https://github.com/MokgadiV]
 
 where the Codes at?
 Contributed by : [https://github.com/PKRampai]
